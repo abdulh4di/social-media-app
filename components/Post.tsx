@@ -140,7 +140,7 @@ export function PostHeader({ username, name, timestamp, text, replyTo }: PostHea
             {name}
           </span>
           <span className="inline-block whitespace-nowrap overflow-hidden text-ellipsis max-w-[60px] min-[400px]:max-w[100px] min-[500px]:max-w-[140px] sm:max-w-[160px]">
-            {username}
+           @{username}
           </span>
           {timestamp && (
             <>
